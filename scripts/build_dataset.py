@@ -86,10 +86,17 @@ def load_logs(chain, kind):
         with gzip.open(path, "rt") as f:
             return json.load(f)
     # Repo copies are base64-encoded (text-only push); decode transparently.
+    # The largest file is split into .b64.partNN chunks.
     import base64
+    import glob
     import io
-    with open(path + ".b64", "rb") as f:
-        raw = base64.b64decode(f.read())
+    if os.path.exists(path + ".b64"):
+        with open(path + ".b64", "rb") as f:
+            encoded = f.read()
+    else:
+        encoded = b"".join(open(p, "rb").read()
+                            for p in sorted(glob.glob(path + ".b64.part*")))
+    raw = base64.b64decode(encoded)
     with gzip.open(io.BytesIO(raw), "rt") as f:
         return json.load(f)
 

@@ -60,8 +60,9 @@ source (`src/PoidhV3.sol`, `src/PoidhClaimNFT.sol`).
    provider's free-tier range limit; Base additionally uses a JSON-RPC
    batch mode for Alchemy's public endpoint and a pruned-but-fast endpoint
    for the ≥64.5M tail). Raw logs are committed base64-encoded as
-   `data/raw_logs_<chain>_<core|nft>.json.gz.b64` (the build/verify
-   scripts decode them transparently; `base64 -d` recovers the `.gz`)
+   `data/raw_logs_<chain>_<core|nft>.json.gz.b64` — Base core is split
+   into `.b64.partNN` chunks (the build/verify scripts decode them
+   transparently; `cat …part* | base64 -d` recovers the `.gz`)
    (Mainnet 830 core + 928 NFT, Arbitrum 1,455 + 1,711, Base 9,557 + 13,532).
 2. **ETH paid** (`scripts/build_dataset.py`): for each bounty completed by
    the cutoff (`ClaimAccepted` at/before the cutoff block), each
