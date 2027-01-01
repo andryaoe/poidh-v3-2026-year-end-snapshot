@@ -1,0 +1,44 @@
+{
+  "mainnet": {
+    "cutoff_block": 26757269,
+    "bountyCounter_onchain": 58,
+    "claimCounter_onchain": 446,
+    "treasury_onchain": "0x293e70b7e1ec808358461f5d6247cdb877b6ded2",
+    "poidhNft_onchain": "0x9c5f45d5e1382e4058d334d93c6c01442012a4d9",
+    "nft_poidh_onchain": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
+    "escrow_balanceOf_onchain": 408,
+    "ownerOf_checked": 445,
+    "ownerOf_mismatches": [],
+    "balanceOf_holders_checked": 21,
+    "balanceOf_mismatches": [],
+    "ok": true
+  },
+  "arbitrum": {
+    "cutoff_block": 538643417,
+    "bountyCounter_onchain": 172,
+    "claimCounter_onchain": 787,
+    "treasury_onchain": "0x1a706a29822921d6c641e472bd33cf945a13fef9",
+    "poidhNft_onchain": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+    "nft_poidh_onchain": "0x5555fa783936c260f77385b4e153b9725fef1719",
+    "escrow_balanceOf_onchain": 661,
+    "ownerOf_checked": 786,
+    "ownerOf_mismatches": [],
+    "balanceOf_holders_checked": 23,
+    "balanceOf_mismatches": [],
+    "ok": true
+  },
+  "base": {
+    "cutoff_block": 78072121,
+    "bountyCounter_onchain": 665,
+    "claimCounter_onchain": 6520,
+    "treasury_onchain": "0xda0fc970cba6f541ba39276a46e1118aceba3916",
+    "poidhNft_onchain": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+    "nft_poidh_onchain": "0x5555fa783936c260f77385b4e153b9725fef1719",
+    "escrow_balanceOf_onchain": 6109,
+    "ownerOf_checked": 6519,
+    "ownerOf_mismatches": [],
+    "balanceOf_holders_checked": 170,
+    "balanceOf_mismatches": [],
+    "ok": true
+  }
+}

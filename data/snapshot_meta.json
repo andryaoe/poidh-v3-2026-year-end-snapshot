@@ -1,0 +1,29 @@
+{
+  "cutoff_timestamp": 1798804799,
+  "chains": {
+    "mainnet": {
+      "core": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
+      "nft": "0x9c5f45d5e1382e4058d334d93c6c01442012a4d9",
+      "cutoff_block": 26757269,
+      "cutoff_timestamp": 1798804799,
+      "core_deployment_block": 25088349,
+      "scan_start_block": 25083349
+    },
+    "arbitrum": {
+      "core": "0x5555fa783936c260f77385b4e153b9725fef1719",
+      "nft": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+      "cutoff_block": 538643417,
+      "cutoff_timestamp": 1798804799,
+      "core_deployment_block": 423059298,
+      "scan_start_block": 423054298
+    },
+    "base": {
+      "core": "0x5555fa783936c260f77385b4e153b9725fef1719",
+      "nft": "0x27e117cc9a8da363442e7bd0618939e3eeeacf6a",
+      "cutoff_block": 78072121,
+      "cutoff_timestamp": 1798804799,
+      "core_deployment_block": 41026079,
+      "scan_start_block": 41021079
+    }
+  }
+}
